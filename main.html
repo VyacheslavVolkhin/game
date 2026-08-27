@@ -1,0 +1,2109 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <title>Главная</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta charset="utf-8" />
+        <meta name="keywords" content="" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="./css/reset.css" />
+        <link rel="stylesheet" href="./css/fancybox.css" />
+        <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+
+        <script src="./js/swiper-bundle.min.js" defer></script>
+        <script src="./js/inputmask.min.js" defer></script>
+        <script src="./js/fancybox.umd.js" defer></script>
+        <script src="./js/scripts.js" defer></script>
+        <link rel="stylesheet" href="./css/style.css" />
+    </head>
+    <body>
+        <!-- wrap -->
+        <div class="wrap">
+            <!--logos-box-->
+            <div class="logos-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="box-inner-wrap">
+                        <div class="elm-photo">
+                            <img src="./img/logos.png" alt="" />
+                        </div>
+                        <a href="" class="btn-action-ico button-soc">
+                            <img
+                                src="data:image/png;base64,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"
+                                alt=""
+                            />
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!--/logos-box-->
+
+            <!--main-box-->
+            <div class="main-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="box-inner-wrap">
+                        <div class="menu-box">
+                            <ul class="menu">
+                                <li>
+                                    <a href="" class="btn-menu active">
+                                        <div class="button-title">магниты</div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="" class="btn-menu">
+                                        <div class="button-title">карта</div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="" class="btn-menu">
+                                        <div class="button-title">механика</div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="" class="btn-menu">
+                                        <div class="button-title">вся коллекция</div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="" class="btn-menu">
+                                        <div class="button-title">партнёры</div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="" class="btn-menu">
+                                        <div class="button-title">вопросы</div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="info-box">
+                            <div class="elm-photo photo-main">
+                                <img src="./img/main-all.png" alt="" />
+                            </div>
+                            <div class="elm-photo photo-left">
+                                <img src="./img/main01.png" alt="" />
+                            </div>
+                            <div class="elm-photo photo-right">
+                                <img src="./img/main02.png" alt="" />
+                            </div>
+                        </div>
+                        <!--tiles-box-->
+                        <div class="tiles-box">
+                            <div class="items-wrap">
+                                <!--item wrap-->
+                                <div class="item-wrap">
+                                    <div class="item-tile-action">
+                                        <div class="elm-ico">
+                                            <img
+                                                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGkAAABpCAYAAAA5gg06AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyhpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDkuMS1jMDAzIDc5Ljk2OTBhODdmYywgMjAyNS8wMy8wNi0yMDo1MDoxNiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDI2LjcgKE1hY2ludG9zaCkiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6Q0NFRjQ5NjQ5ODc3MTFGMUIxMDZCQjM4QUJGNkZBNDAiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6Q0NFRjQ5NjU5ODc3MTFGMUIxMDZCQjM4QUJGNkZBNDAiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpDQ0VGNDk2Mjk4NzcxMUYxQjEwNkJCMzhBQkY2RkE0MCIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDpDQ0VGNDk2Mzk4NzcxMUYxQjEwNkJCMzhBQkY2RkE0MCIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PrD8zx0AAAXdSURBVHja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"
+                                                alt=""
+                                            />
+                                        </div>
+                                        <div class="tile-info-wrap">
+                                            <div class="tile-title">
+                                                <span class="text-att-second">Купи на 700 рублей</span>
+                                                и&nbsp;получи магнит в&nbsp;подарок!
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--/item wrap-->
+                                <!--item wrap-->
+                                <div class="item-wrap">
+                                    <div class="item-tile-action">
+                                        <div class="elm-ico">
+                                            <img
+                                                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGkAAABpCAYAAAA5gg06AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyhpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDkuMS1jMDAzIDc5Ljk2OTBhODdmYywgMjAyNS8wMy8wNi0yMDo1MDoxNiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDI2LjcgKE1hY2ludG9zaCkiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6Q0NFRjQ5Njg5ODc3MTFGMUIxMDZCQjM4QUJGNkZBNDAiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6Q0NFRjQ5Njk5ODc3MTFGMUIxMDZCQjM4QUJGNkZBNDAiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpDQ0VGNDk2Njk4NzcxMUYxQjEwNkJCMzhBQkY2RkE0MCIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDpDQ0VGNDk2Nzk4NzcxMUYxQjEwNkJCMzhBQkY2RkE0MCIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pv+QN18AAAjuSURBVHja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"
+                                                alt=""
+                                            />
+                                        </div>
+                                        <div class="tile-info-wrap">
+                                            <div class="tile-title">
+                                                <span class="text-att-second">два магнита</span>
+                                                за&nbsp;покупку товаров-партнёров
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--/item wrap-->
+                                <!--item wrap-->
+                                <div class="item-wrap">
+                                    <div class="item-tile-action">
+                                        <div class="elm-ico">
+                                            <img
+                                                src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGkAAABpCAYAAAA5gg06AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyhpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDkuMS1jMDAzIDc5Ljk2OTBhODdmYywgMjAyNS8wMy8wNi0yMDo1MDoxNiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDI2LjcgKE1hY2ludG9zaCkiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6OTg4RDUwQzE5ODc5MTFGMUIxMDZCQjM4QUJGNkZBNDAiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6OTg4RDUwQzI5ODc5MTFGMUIxMDZCQjM4QUJGNkZBNDAiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDpDQ0VGNDk2QTk4NzcxMUYxQjEwNkJCMzhBQkY2RkE0MCIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDo5ODhENTBDMDk4NzkxMUYxQjEwNkJCMzhBQkY2RkE0MCIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PuzQ5SEAAAbHSURBVHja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"
+                                                alt=""
+                                            />
+                                        </div>
+                                        <div class="tile-info-wrap">
+                                            <div class="tile-title">купи магнит на&nbsp;кассе</div>
+                                            <div class="tile-total text-att-second">
+                                                <div class="tile-total-value">59</div>
+                                                <div class="tile-total-subvalue">99</div>
+                                                <div class="tile-totla-unit">руб.</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--/item wrap-->
+                            </div>
+                        </div>
+                        <!--/tiles-box-->
+                    </div>
+                </div>
+            </div>
+            <!--/main-box-->
+
+            <!--slider-box-->
+            <div class="slider-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="title-box">
+                        <h2 class="h1-title section-title text-att">собери всю коллекцию!</h2>
+                    </div>
+                    <div class="slider-inner-wrap slider-line">
+                        <div class="slider-wrap swiper">
+                            <div class="slider swiper-wrapper">
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider01.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider01"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider02.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider02"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider03.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider03"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider04.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider04"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider05.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider05"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider06.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider06"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider07.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider07"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider01.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider08"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider02.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider09"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider03.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider10"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider04.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider11"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider05.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider12"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider06.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider13"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider07.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider14"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider01.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider15"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider02.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider16"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider03.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider17"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider04.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider18"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider05.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider19"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider06.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider20"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider07.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider21"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider01.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider22"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider02.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider23"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider03.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider24"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider04.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider25"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider05.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider26"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider06.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider27"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider07.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider28"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider01.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider29"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider02.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider30"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider03.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider31"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider04.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider32"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider05.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider33"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider06.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider34"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider07.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider35"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider01.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider36"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider02.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider37"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider03.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider38"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider04.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider39"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider05.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider40"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider06.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider41"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <img
+                                        src="./img/slider07.png"
+                                        alt=""
+                                        class="js-popup-open"
+                                        data-popup="popup-slider"
+                                        data-slide="slider42"
+                                    />
+                                </div>
+                                <!--/sl-wrap-->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="more-box">
+                        <a href="" class="btn">
+                            <div class="button-title">смотреть</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!--/slider-box-->
+
+            <!--interactiv-box-->
+            <div class="interactiv-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="title-box">
+                        <h2 class="h1-title section-title">
+                            жми на достопримечательности
+                            <br class="elm-hidden-mobile" />
+                            и&nbsp;узнавай больше!
+                        </h2>
+                    </div>
+                    <div class="box-inner-wrap">
+                        <img src="./img/map.jpg" alt="" style="display: block; width: 100%" />
+                    </div>
+                </div>
+            </div>
+            <!--/interactiv-box-->
+
+            <!--buy-info-box-->
+            <div class="buy-info-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="title-box">
+                        <h2 class="h1-title section-title">
+                            покупай набор с&nbsp;картой
+                            <br class="elm-hidden-mobile" />
+                            и&nbsp;путешествуй по&nbsp;России!
+                        </h2>
+                        <h3 class="h3-title">
+                            отгадывай загадки, ищи правдивые факты,
+                            <br class="elm-hidden-mobile" />
+                            узнавай больше нового и&nbsp;интересного о&nbsp;нашей стране!
+                        </h3>
+                    </div>
+                    <div class="box-inner-wrap">
+                        <div class="h3-title box-title text-att-third">в наборе:</div>
+                        <div class="items-wrap">
+                            <!--item wrap-->
+                            <div class="item-wrap">
+                                <div class="item-tile-buy">
+                                    <div class="elm-photo">
+                                        <img src="./img/buy01.png" alt="" />
+                                    </div>
+                                    <div class="tile-info-wrap">
+                                        <div class="tile-info">карта росии</div>
+                                    </div>
+                                    <div class="tile-title-wrap">
+                                        <div class="tile-title h3-title">со знаковыми достопримечательностями</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/item wrap-->
+                            <!--item wrap-->
+                            <div class="item-wrap">
+                                <div class="item-tile-buy">
+                                    <div class="elm-photo">
+                                        <img src="./img/buy02.png" alt="" />
+                                    </div>
+                                    <div class="tile-info-wrap">
+                                        <div class="tile-info">80 карточек:</div>
+                                    </div>
+                                    <div class="tile-title-wrap">
+                                        <div class="tile-title h3-title">факты и вопросы</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/item wrap-->
+                            <!--item wrap-->
+                            <div class="item-wrap">
+                                <div class="item-tile-buy">
+                                    <div class="elm-photo">
+                                        <img src="./img/buy03.png" alt="" />
+                                    </div>
+                                    <div class="tile-info-wrap">
+                                        <div class="tile-info">кубик</div>
+                                    </div>
+                                    <div class="tile-title-wrap">
+                                        <div class="tile-title h3-title">и 4 фишки</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/item wrap-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--/buy-info-box-->
+
+            <!--buy-action-box-->
+            <div class="buy-action-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="box-inner-wrap">
+                        <div class="title-inner-wrap">
+                            <div class="title-wrap">
+                                <h2 class="h1-title section-title">
+                                    покупай набор с&nbsp;картой
+                                    <span class="text-att-second">со&nbsp;скидкой!</span>
+                                </h2>
+                                <h3 class="h3-title">Получай звёзды и&nbsp;обменивай их на&nbsp;скидку!</h3>
+                            </div>
+                            <div class="title-info-wrap">
+                                <h3 class="h3-title text-att-second">Как получить звёзды:</h3>
+                                <div class="items-wrap">
+                                    <div class="item-wrap">
+                                        <div class="item-tile-star">
+                                            <div class="elm-ico">
+                                                <img
+                                                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFcAAABXCAYAAABxyNlsAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyhpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDkuMS1jMDAzIDc5Ljk2OTBhODdmYywgMjAyNS8wMy8wNi0yMDo1MDoxNiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDI2LjcgKE1hY2ludG9zaCkiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MUU3RTQ4RDM5ODgxMTFGMUIxMDZCQjM4QUJGNkZBNDAiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MUU3RTQ4RDQ5ODgxMTFGMUIxMDZCQjM4QUJGNkZBNDAiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDoxRTdFNDhEMTk4ODExMUYxQjEwNkJCMzhBQkY2RkE0MCIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDoxRTdFNDhEMjk4ODExMUYxQjEwNkJCMzhBQkY2RkE0MCIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PnBpjrgAAAqgSURBVHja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"
+                                                    alt=""
+                                                />
+                                            </div>
+                                            <div class="tile-title">За покупки от&nbsp;400&nbsp;рублей</div>
+                                        </div>
+                                    </div>
+                                    <div class="item-wrap">
+                                        <div class="item-tile-star">
+                                            <div class="elm-ico">
+                                                <img
+                                                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFcAAABXCAYAAABxyNlsAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyhpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDkuMS1jMDAzIDc5Ljk2OTBhODdmYywgMjAyNS8wMy8wNi0yMDo1MDoxNiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDI2LjcgKE1hY2ludG9zaCkiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MUU3RTQ4RDM5ODgxMTFGMUIxMDZCQjM4QUJGNkZBNDAiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MUU3RTQ4RDQ5ODgxMTFGMUIxMDZCQjM4QUJGNkZBNDAiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDoxRTdFNDhEMTk4ODExMUYxQjEwNkJCMzhBQkY2RkE0MCIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDoxRTdFNDhEMjk4ODExMUYxQjEwNkJCMzhBQkY2RkE0MCIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PnBpjrgAAAqgSURBVHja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"
+                                                    alt=""
+                                                />
+                                            </div>
+                                            <div class="tile-title">За каждые два товара-партнёра</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-inner-wrap">
+                            <div class="elm-ico">
+                                <img src="./img/star-main.png" alt="" />
+                            </div>
+                            <div class="info-wrap">
+                                <div class="h3-title info-title">
+                                    При накоплении:
+                                    <br />
+                                    <span class="text-att-second">5&nbsp;звёзд – скидка 15%</span>
+                                    , сумма набора 594,99&nbsp;руб.
+                                    <br />
+                                    <span class="text-att-second">10&nbsp;звёзд- скидка 30%</span>
+                                    , сумма набора 489,99&nbsp;руб.
+                                </div>
+                                <div class="h3-title info-subtitle">
+                                    Стоимость набора без&nbsp;накопления звёзд - 699,99&nbsp;руб.
+                                </div>
+                            </div>
+                            <div class="elm-ico">
+                                <img src="./img/discount-main.png" alt="" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--/buy-action-box-->
+
+            <!--tiles-slider-box-->
+            <div class="tiles-slider-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="title-box">
+                        <h2 class="h1-title text-att section-title">
+                            больше магнитов!
+                            <br />
+                            <span class="title-decor">за покупку товаров-партнёров</span>
+                        </h2>
+                    </div>
+                    <div class="slider-inner-wrap slider-tiles">
+                        <div class="slider-wrap swiper">
+                            <div class="slider swiper-wrapper">
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="item-tile-catalog">
+                                        <div class="tile-content-wrap">
+                                            <div class="tile-head-wrap">
+                                                <div class="tile-head">
+                                                    <div class="tile-head-title">
+                                                        магнит за покупку
+                                                        <span class="text-att-second">двух товаров</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="tile-photo-wrap">
+                                                <div class="elm-photo photo-contain">
+                                                    <img src="./img/catalog.jpg" alt="" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tile-title-wrap">
+                                            <div class="tile-title">
+                                                Наименование
+                                                <br />
+                                                товара
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="item-tile-catalog">
+                                        <div class="tile-content-wrap">
+                                            <div class="tile-head-wrap">
+                                                <div class="tile-head">
+                                                    <div class="tile-head-title">
+                                                        магнит за покупку
+                                                        <span class="text-att-second">двух товаров</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="tile-photo-wrap">
+                                                <div class="elm-photo photo-contain">
+                                                    <img src="./img/catalog.jpg" alt="" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tile-title-wrap">
+                                            <div class="tile-title">
+                                                Наименование
+                                                <br />
+                                                товара
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="item-tile-catalog">
+                                        <div class="tile-content-wrap">
+                                            <div class="tile-head-wrap">
+                                                <div class="tile-head">
+                                                    <div class="tile-head-title">
+                                                        магнит за покупку
+                                                        <span class="text-att-second">двух товаров</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="tile-photo-wrap">
+                                                <div class="elm-photo photo-contain">
+                                                    <img src="./img/catalog.jpg" alt="" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tile-title-wrap">
+                                            <div class="tile-title">
+                                                Наименование
+                                                <br />
+                                                товара
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="item-tile-catalog">
+                                        <div class="tile-content-wrap">
+                                            <div class="tile-head-wrap">
+                                                <div class="tile-head">
+                                                    <div class="tile-head-title">
+                                                        магнит за покупку
+                                                        <span class="text-att-second">двух товаров</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="tile-photo-wrap">
+                                                <div class="elm-photo photo-contain">
+                                                    <img src="./img/catalog.jpg" alt="" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tile-title-wrap">
+                                            <div class="tile-title">
+                                                Наименование
+                                                <br />
+                                                товара
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="item-tile-catalog">
+                                        <div class="tile-content-wrap">
+                                            <div class="tile-head-wrap">
+                                                <div class="tile-head">
+                                                    <div class="tile-head-title">
+                                                        магнит за покупку
+                                                        <span class="text-att-second">двух товаров</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="tile-photo-wrap">
+                                                <div class="elm-photo photo-contain">
+                                                    <img src="./img/catalog.jpg" alt="" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tile-title-wrap">
+                                            <div class="tile-title">
+                                                Наименование
+                                                <br />
+                                                товара
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="item-tile-catalog">
+                                        <div class="tile-content-wrap">
+                                            <div class="tile-head-wrap">
+                                                <div class="tile-head">
+                                                    <div class="tile-head-title">
+                                                        магнит за покупку
+                                                        <span class="text-att-second">двух товаров</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="tile-photo-wrap">
+                                                <div class="elm-photo photo-contain">
+                                                    <img src="./img/catalog.jpg" alt="" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tile-title-wrap">
+                                            <div class="tile-title">
+                                                Наименование
+                                                <br />
+                                                товара
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="item-tile-catalog">
+                                        <div class="tile-content-wrap">
+                                            <div class="tile-head-wrap">
+                                                <div class="tile-head">
+                                                    <div class="tile-head-title">
+                                                        магнит за покупку
+                                                        <span class="text-att-second">двух товаров</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="tile-photo-wrap">
+                                                <div class="elm-photo photo-contain">
+                                                    <img src="./img/catalog.jpg" alt="" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tile-title-wrap">
+                                            <div class="tile-title">
+                                                Наименование
+                                                <br />
+                                                товара
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="item-tile-catalog">
+                                        <div class="tile-content-wrap">
+                                            <div class="tile-head-wrap">
+                                                <div class="tile-head">
+                                                    <div class="tile-head-title">
+                                                        магнит за покупку
+                                                        <span class="text-att-second">двух товаров</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="tile-photo-wrap">
+                                                <div class="elm-photo photo-contain">
+                                                    <img src="./img/catalog.jpg" alt="" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tile-title-wrap">
+                                            <div class="tile-title">
+                                                Наименование
+                                                <br />
+                                                товара
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                            </div>
+                        </div>
+                        <div
+                            class="btn-action-ico ico-arrow ico-arrow-prev button-slider button-slider-prev button-slider-tiles-prev"
+                        ></div>
+                        <div
+                            class="btn-action-ico ico-arrow ico-arrow-next button-slider button-slider-next button-slider-tiles-next"
+                        ></div>
+                        <div class="slider-pagination slider-tiles-pagination"></div>
+                    </div>
+                    <div class="more-box">
+                        <a href="" class="btn button-second">
+                            <div class="button-title">БОЛЬШЕ ТОВАРОВ</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!--/tiles-slider-box-->
+
+            <!--partners-slider-box-->
+            <div class="partners-slider-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="title-box">
+                        <h2 class="h1-title section-title">партнёры акции</h2>
+                    </div>
+                    <div class="slider-inner-wrap slider-logos">
+                        <div class="slider-wrap swiper">
+                            <div class="slider swiper-wrapper">
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner01.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner02.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner03.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner04.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner01.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner02.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner03.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner04.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner01.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner02.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner03.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner04.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner01.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner02.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner03.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                                <!--sl-wrap-->
+                                <div class="sl-wrap swiper-slide">
+                                    <a href="" class="elm-photo photo-contain">
+                                        <img src="./img/partner04.png" alt="" />
+                                    </a>
+                                </div>
+                                <!--/sl-wrap-->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--/partners-slider-box-->
+
+            <!--map-info-box-->
+            <div class="map-info-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="title-box"><h2 class="h1-title section-title">карта магазинов</h2></div>
+                    <div class="box-inner-wrap">
+                        <!-- script map -->
+                    </div>
+                </div>
+            </div>
+            <!--/map-info-box-->
+
+            <!--questions-box-->
+            <div class="questions-box cnt-section">
+                <div class="inner-wrap">
+                    <div class="title-box">
+                        <div class="h1-title section-title">вопросы и ответы</div>
+                    </div>
+                    <div class="items-inner-wrap">
+                        <div class="items-wrap">
+                            <!--item wrap-->
+                            <div class="item-wrap">
+                                <div class="item-tile-question">
+                                    <a href="" class="btn-question js-btn-tgl">
+                                        <div class="button-title">сроки регистрации чеков</div>
+                                    </a>
+                                    <div class="tile-content-block">
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut, consectetur
+                                            suscipit! Temporibus quo mollitia molestiae quis, commodi adipisci
+                                            laudantium. Nemo, sit. Recusandae laudantium ipsa vel, totam veritatis
+                                            minima impedit ea?
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/item wrap-->
+                            <!--item wrap-->
+                            <div class="item-wrap">
+                                <div class="item-tile-question">
+                                    <a href="" class="btn-question js-btn-tgl">
+                                        <div class="button-title">какие призы в акции?</div>
+                                    </a>
+                                    <div class="tile-content-block">
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut, consectetur
+                                            suscipit! Temporibus quo mollitia molestiae quis, commodi adipisci
+                                            laudantium. Nemo, sit. Recusandae laudantium ipsa vel, totam veritatis
+                                            minima impedit ea?
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/item wrap-->
+                            <!--item wrap-->
+                            <div class="item-wrap">
+                                <div class="item-tile-question">
+                                    <a href="" class="btn-question js-btn-tgl">
+                                        <div class="button-title">сколько призов я могу получить?</div>
+                                    </a>
+                                    <div class="tile-content-block">
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut, consectetur
+                                            suscipit! Temporibus quo mollitia molestiae quis, commodi adipisci
+                                            laudantium. Nemo, sit. Recusandae laudantium ipsa vel, totam veritatis
+                                            minima impedit ea?
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/item wrap-->
+                            <!--item wrap-->
+                            <div class="item-wrap">
+                                <div class="item-tile-question">
+                                    <a href="" class="btn-question js-btn-tgl">
+                                        <div class="button-title">как принять участие в акции</div>
+                                    </a>
+                                    <div class="tile-content-block">
+                                        <p>
+                                            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut, consectetur
+                                            suscipit! Temporibus quo mollitia molestiae quis, commodi adipisci
+                                            laudantium. Nemo, sit. Recusandae laudantium ipsa vel, totam veritatis
+                                            minima impedit ea?
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--/item wrap-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--/questions-box-->
+
+            <!-- footer -->
+            <footer class="footer">
+                <div class="inner-wrap">
+                    <div class="info-wrap">
+                        <p>
+                            Срок регистрации кодов: с 14.02.2024 г. по 12.03.2024 г. включительно.Полная информация об
+                            организаторе, правилах, призовом фонде, количестве призов, сроке, месте и порядке их
+                            получения читайте в правилах акции.
+                            <br />
+                            Сохраняйте чеки и купоны с уникальным кодом до конца Акции. Пользовательское соглашение
+                        </p>
+                    </div>
+                </div>
+            </footer>
+            <!-- /footer -->
+        </div>
+        <!-- /wrap -->
+
+        <!--popup-outer-box-->
+        <div class="popup-outer-box" id="popup-slider">
+            <div class="popup-box">
+                <a href="" class="btn-popup-close btn-action-ico ico-close js-popup-close"></a>
+                <div class="popup-content-wrap">
+                    <div class="slider-inner-wrap slider-popup">
+                        <div class="slider-wrap swiper">
+                            <div class="slider swiper-wrapper">
+                                <div class="sl-wrap swiper-slide" id="slider01">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider01.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider02">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider02.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider03">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider03.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider04">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider04.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider05">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider05.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider06">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider06.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider07">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider07.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider08">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider01.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider09">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider02.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider10">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider03.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider11">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider04.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider12">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider05.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider13">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider06.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider14">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider07.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider15">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider01.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider16">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider02.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider17">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider03.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider18">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider04.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider19">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider05.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider20">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider06.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider21">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider07.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider22">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider01.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider23">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider02.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider24">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider03.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider25">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider04.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider26">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider05.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider27">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider06.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider28">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider07.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider29">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider01.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider30">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider02.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider31">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider03.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider32">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider04.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider33">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider05.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider34">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider06.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider35">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider07.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider36">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider01.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider37">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider02.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider38">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider03.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider39">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider04.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider40">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider05.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider41">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider06.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sl-wrap swiper-slide" id="slider42">
+                                    <div class="sl-inner-wrap">
+                                        <div class="sl-content-wrap">
+                                            <div class="elm-photo photo-contain">
+                                                <img src="./img/slider07.png" alt="" />
+                                            </div>
+                                            <div class="sl-info">
+                                                <div class="sl-title h1-title text-att">Московский Кремль</div>
+                                                <p>
+                                                    Московский Кремль — крепость в центре Москвы и древнейшая её часть,
+                                                    главный общественно-политический и историко-художественный комплекс
+                                                    города, официальная резиденция президента Российской Федерации,
+                                                    вплоть до распада СССР в декабре 1991 года была официальной
+                                                    резиденцией Генерального секретаря ЦК КПСС,
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="btn-action-ico ico-arrow ico-arrow-prev button-slider button-slider-prev button-slider-popup-prev"
+                        ></div>
+                        <div
+                            class="btn-action-ico ico-arrow ico-arrow-next button-slider button-slider-next button-slider-popup-next"
+                        ></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--/popup-outer-box-->
+    </body>
+</html>
