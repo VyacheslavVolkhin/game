@@ -803,6 +803,8 @@ html.with-fancybox body.hide-scrollbar {
   color: var(--clr-base);
   -webkit-transition: all ease 0.2s;
   transition: all ease 0.2s;
+  position: relative;
+  overflow: hidden;
 }
 .item-tile-catalog:hover {
   color: var(--clr-att);
@@ -818,6 +820,8 @@ html.with-fancybox body.hide-scrollbar {
   -webkit-box-direction: normal;
   -ms-flex-direction: column;
   flex-direction: column;
+  position: relative;
+  overflow: hidden;
   gap: 15px;
   border-radius: 2.4rem;
   border: 2px solid #a4a4a4;
@@ -1868,13 +1872,20 @@ html.with-fancybox body.hide-scrollbar {
   margin-bottom: 0;
 }
 @media (max-width: 1023px) {
-  .collections-slider-box .button-slider {
-    display: none;
+  .collections-slider-box .slider-inner-wrap {
+    padding-left: 0;
+    padding-right: 0;
   }
-  .collections-slider-box .slider-pagination {
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
+  .collections-slider-box .button-slider-prev {
+    margin-left: 10px;
+  }
+  .collections-slider-box .button-slider-next {
+    margin-right: 10px;
+  }
+  .collections-slider-box .btn-action-ico.ico-arrow {
+    width: 36px;
+    height: 36px;
+    margin-top: -18px;
   }
   .tiles-slider-box .slider-inner-wrap {
     padding: 0;
@@ -1885,13 +1896,16 @@ html.with-fancybox body.hide-scrollbar {
   .tiles-slider-box .sl-wrap {
     padding: 0 5px;
   }
-  .tiles-slider-box .button-slider {
-    display: none;
+  .tiles-slider-box .button-slider-prev {
+    margin-left: 10px;
   }
-  .tiles-slider-box .slider-pagination {
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: flex;
+  .tiles-slider-box .button-slider-next {
+    margin-right: 10px;
+  }
+  .tiles-slider-box .btn-action-ico.ico-arrow {
+    width: 36px;
+    height: 36px;
+    margin-top: -18px;
   }
   .buy-action-box .section-title {
     font-size: 6rem;
@@ -1988,7 +2002,7 @@ html.with-fancybox body.hide-scrollbar {
     margin-top: -3rem;
   }
   .info-box.type-second .photo-main {
-    margin: 0 0 -20px auto;
+    margin: 0 0 -15px auto;
     max-width: 62%;
   }
   .info-box.type-second .photo-left {
