@@ -1698,7 +1698,7 @@ html.with-fancybox body.hide-scrollbar {
   position: absolute;
   top: 1rem;
   left: 7%;
-  z-index: 1;
+  z-index: 4;
 }
 .info-box .photo-right {
   width: 30%;
